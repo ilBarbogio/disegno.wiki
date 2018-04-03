@@ -22,5 +22,9 @@ farà si che punto trasli e cambi colore allo scadre dell'intervallo 1000, e non
 
     A.trasla(100,50,1000).sfuma([-255,+255,0],1000);
 
+### Una nota sul tempo
+
+Il tempo viene scandito da un ciclo che ripete le operazioni di disegno una volta ogni _deltaTime_ millisecondi. Questo valore per l'intervallo "di base" è di default pari a 20 millisecondi. Siccome la libreria adotta come strategia quella di ampliare le dimensioni degli oggetti (compilando e raccogliendo in ogni oggetto le informazioni utili a disegnare ogni singolo fotogramma) per snellire le procedure di disegno (la lettura dell'ultimo fotogramma ancora non disegnato per ogni oggetto), venti millisecondi sono più che sufficienti a percorrere tutta la routine del ciclo.
+La definizione di un intervallo base più breve non incide sulla velocità dell'animazione in modo utile: si possono ridurre i tempi direttamente al momento della definizione di una trasformazione, e se è vero che si perderà qualche fotogramma, è altrettanto vero che non dovrebbe fare troppa differenza per l'occhio umano. Il rapporto tra i tempi, che *non sono quindi direttamente traducibili in millisecondi* e animazione può essere usato per giocare sulla frequenza dei singoli interventi di disegno quando si vogliono comporre figure a tratteggio, più che per rendere più fluida l'animazione.
 
 ***
