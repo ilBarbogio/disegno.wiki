@@ -19,12 +19,24 @@ Per le opzioni di disegno, fare riferimento alla pagina apposita di questa wiki.
 
 ## Punto
 
-    D.punto(X,Y);
+    D.punto( X, Y);
 
-Crea un punto alle coordinate (_X_,_Y_). Usa come raggio lo spessore del tratto di disegno, e come colore il colore del tratto.
+* _X_,_Y_: coordinate del punto.
+* _eredita_: colore da colore del tratto, raggio da spessore del tratto.
 
 ## Segmento
 
-    D.linea(Xa,Ya,Xb,Yb,offset);
+    D.linea(Xa, Ya, Xb, Yb, offset);
 
-Crea un segmento di estremi (_Xa_,_Ya_) e (_Xb_,_Yb_), ereditando colore e spessore del tratto. _Offset_ è opzionale, e posizione il centro di rotazione del segmento: il suo valore di default è 0.5, il valore -1 posiziona il centro sul primo estremo del segmento, +1 sul secondo.
+* _Xa_,_Ya_ e _Xb_,_Yb_: coordinate degli estremi del segmento.
+* _offset_ è opzionale (default: 0.5): posiziona il centro di rotazione del segmento. Se omesso suo valore di default è 0.5, corrispondente al punto medio, mentre il valore -1 posiziona il centro sul primo estremo del segmento, il valore +1 sul secondo.
+* _eredita_: colore e spessore dalle corrispondenti caratteristiche del tratto.
+
+## Cerchio
+
+    D.cerchio(X, Y, raggio, stile);
+
+* _X_,_Y_: coordinate del centro del cerchio.
+* _raggio_: raggio del cerchio.
+* _stile_ è opzionale (default:"vuoto"): decide se disegnare soltanto il bordo ("bordo"), solamente la parte interna ("pieno"), oppure entrambi ("tutto").
+* _eredita_: colore e spessore del bordo dal tratto, colore dell'interno dal colore di riempimento.
