@@ -21,4 +21,10 @@ Per le opzioni di disegno, fare riferimento alla pagina apposita di questa wiki.
 
     D.punto(X,Y);
 
-Questa funzione crea un punto alle coordinate X,Y.
+Crea un punto alle coordinate (_X_,_Y_). Usa come raggio lo spessore del tratto di disegno, e come colore il colore del tratto.
+
+## Segmento
+
+    D.linea(Xa,Ya,Xb,Yb,offset);
+
+Crea un segmento di estremi (_Xa_,_Ya_) e (_Xb_,_Yb_), ereditando colore e spessore del tratto. _Offset_ è opzionale, e posizione il centro di rotazione del segmento: il suo valore di default è 0.5, il valore -1 posiziona il centro sul primo estremo del segmento, +1 sul secondo.
