@@ -38,7 +38,7 @@ Per prima cosa, dovrete inserire all'interno del tag html <script> il comando **
       //...
     </script>
 
-Adesso la vostra tela, di dimensioni pari a 600x600 pixels, è pronta... ma se aprite il vostro file html non si vede nulla: aggiungiamo qualcosa di semplice, ad esempio un bel punto esattamente nel centro:
+Adesso la vostra tela, di dimensioni pari a 600x600 pixels, è pronta, le coordinate sono come quelle di un piano cartesiano, con l'origine (0,0) in basso a sinistra, asse x verso detra e asse y verso l'alto. Proviamo ad aprire il nostro file html... ma non si vede nulla, ovviamente: non abbiamo chiesto di disegnare nulla! Aggiungiamo qualcosa di semplice, ad esempio un bel punto esattamente nel centro:
     <script>
       //Creazione della tela
       D.creaTela(600,600);
