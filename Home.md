@@ -63,3 +63,27 @@ Ancora nulla? Certo: dovete dire alla libreria che può cominciare a disegnare g
     </script>
 
 Se tutto è andato come doveva, aprendo la vostra pagina html avrete... ok, un punticino al centro di una paigna bianca. Non è molto, ma significa che avete sistemato tutto a dovere, e la libreria è pronta all'uso!
+Per chi volesse buttarsi dritto dritto nella mischia, ecco il codice completo della paginetta così creata:
+    <!DOCTYPE html>
+    <head>
+      <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>LibreriaD</title>
+	<script src="libreriaD.js"></script>
+    </head>
+
+    <body>
+	<script>
+          //Creazione della tela
+          D.creaTela(600,600);
+      
+          //creiamo un punto al centro
+          var punto=new D.punto(300,300);
+      
+          //avviamo il disegno
+          D.anima();
+	</script>
+    </body>
+
+    </html>
