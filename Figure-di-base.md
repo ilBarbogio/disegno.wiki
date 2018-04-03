@@ -29,7 +29,7 @@ Per le opzioni di disegno, fare riferimento alla pagina apposita di questa wiki.
     D.linea(Xa, Ya, Xb, Yb, offset);
 
 * _Xa_,_Ya_ e _Xb_,_Yb_: coordinate degli estremi del segmento.
-* _offset_ è opzionale (default: 0.5): posiziona il centro di rotazione del segmento. Se omesso suo valore di default è 0.5, corrispondente al punto medio, mentre il valore -1 posiziona il centro sul primo estremo del segmento, il valore +1 sul secondo.
+* _offset_ è opzionale (default: 0.5): posiziona il centro di trasformazione del segmento. Se omesso suo valore di default è 0.5, corrispondente al punto medio, mentre il valore -1 posiziona il centro sul primo estremo del segmento, il valore +1 sul secondo.
 * _eredita_: colore e spessore dalle corrispondenti caratteristiche del tratto.
 
 ## Cerchio
