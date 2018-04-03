@@ -13,3 +13,12 @@ _Assegnare una variabile significa dare un valore, in senso lato, alla variabile
 _Parole "riservate" esistono in ogni linguaggio di programmazione, servono per comunicare al programma comandi predisposti, o per recuperare informazioni di sistema o altro. Nel nostro esempio, var e new sono parole riservate, e sarà quindi una pessima idea chiamare proprio "var" una variabile._
 
 Questa libreria mette a disposizione diverse forme di base, ognuna con le sue caratteristiche. Alcune di queste devono essere indicate al momento della creazione (dichiarazione e primo assegnamento) della variabile, altre vengono ereditate dalle opzioni che la libreria mantiene costantemente in memoria, e che riguardano aspetti generali: il colore del tratto di disegno, quello del riempimento, lo spessore del tratto, ed altro. Un oggetto recupera queste impostazioni generali al momento della sua "nascita", ma modificare successivamente le stesse opzioni non avrà effetto sull'oggetto.
+Per le opzioni di disegno, fare riferimento alla pagina apposita di questa wiki.
+
+***
+
+## Punto
+
+    D.punto(X,Y);
+
+Questa funzione crea un punto alle coordinate X,Y.
