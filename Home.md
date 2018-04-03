@@ -64,6 +64,7 @@ Ancora nulla? Certo: dovete dire alla libreria che può cominciare a disegnare g
 
 Se tutto è andato come doveva, aprendo la vostra pagina html avrete... ok, un punticino al centro di una paigna bianca. Non è molto, ma significa che avete sistemato tutto a dovere, e la libreria è pronta all'uso!
 Per chi volesse buttarsi dritto dritto nella mischia, ecco il codice completo della paginetta così creata:
+
     <!DOCTYPE html>
     <head>
       <meta charset="UTF-8">
