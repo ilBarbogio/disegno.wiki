@@ -1,0 +1,1 @@
+# Figure di base disponibili nella libreria
