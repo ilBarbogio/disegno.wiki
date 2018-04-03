@@ -43,7 +43,9 @@ Adesso la vostra tela, di dimensioni pari a 600x600 pixels, è pronta... ma se a
       //Creazione della tela
       D.creaTela(600,600);
       
+      //creaiamo un punto al centro
       var punto=new D.punto(300,300);
+
       //...
     </script>
 
@@ -53,9 +55,11 @@ Ancora nulla? Certo: dovete dire alla libreria che può cominciare a disegnare g
       //Creazione della tela
       D.creaTela(600,600);
       
+      //creiamo un punto al centro
       var punto=new D.punto(300,300);
       
+      //avviamo il disegno
       D.anima();
     </script>
 
-Se tutto è andato come doveva, aprendo la vostra pagina html avrete...
+Se tutto è andato come doveva, aprendo la vostra pagina html avrete... ok, un punticino al centro di una paigna bianca. Non è molto, ma significa che avete sistemato tutto a dovere, e la libreria è pronta all'uso!
