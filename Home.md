@@ -9,4 +9,48 @@ Benvenuti nella documentazione della libreria di disegno creata da Alberto Carmi
 Non tutti questi obiettivi sono già chiari e in vista, ma nel frattempo la libreira servirà da palestra e sarà, si spera, un lavoro divertente.
 
 ***
+## Come cominciare
+Per iniziare ad utilizzare la libreriaD avrete bisogno di una pagina html, nella quale caricare (nell'header) la libreria. Se non siete troppo abili nella programmazione, vi basterà prendere un editor di testo (anche il semplice notepad di windows, ma consiglio tra i tanti Notepad++ o, se pensate di volervi dedicare un più assiduamente alla programmazione, Visual Studio Code), creare un nuovo file con nome a piacere ed estensione html, e inserire questo codice:
+    
+    <!DOCTYPE html>
+    <head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>LibreriaD</title>
+	<script src="libreriaD.js"></script>
+    </head>
 
+    <body>
+	<script>
+          //QUI METTERETE IL VOSTRO CODICE
+	</script>
+    </body>
+
+    </html>
+Fatto questo, salvate il file e mettetelo in una cartella assieme al file libreriaD.js. Ora siete pronti a cominciare ad utilizzare la libreria!
+Per prima cosa, dovrete inserire all'interno del tag html <script> il comando **D.creaTela(x,y)** per creare la tela sulla quale disegnare i vostri oggetti:
+    <script>
+      //Creazione della tela
+      D.creaTela(600,600);
+      
+      //...
+    </script>
+Adesso la vostra tela, di dimensioni pari a 600x600 pixels, è pronta... ma se aprite il vostro file html non si vede nulla: aggiungiamo qualcosa di semplice, ad esempio un bel punto esattamente nel centro:
+    <script>
+      //Creazione della tela
+      D.creaTela(600,600);
+      
+      var punto=new D.punto(300,300);
+      //...
+    </script>
+Ancora nulla? Certo: dovete dire alla libreria che può cominciare a disegnare gli oggetti che avete creato, inserendo alla fine il comando **D.anima()**:
+    <script>
+      //Creazione della tela
+      D.creaTela(600,600);
+      
+      var punto=new D.punto(300,300);
+      
+      D.anima();
+    </script>
+Se tutto è andato come doveva, aprendo la vostra pagina html avrete...
